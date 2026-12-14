@@ -8,7 +8,7 @@
 
 I build web applications end to end: developing responsive interfaces, implementing backend logic, connecting the two through REST APIs, and testing features across the stack.
 
-[Selected Work](#selected-work) · [Live Websites](#live-websites) · [LinkedIn ↗](https://www.linkedin.com/in/dimple-kumari018/) · [Email](mailto:kdimple1801@gmail.com)
+[Selected Work](#selected-work) · [Live Websites](#live-websites) · [LinkedIn ↗](https://www.linkedin.com/in/dimple-kumari018/) · [Email ↗](mailto:kdimple1801@gmail.com)
 ## Tech Stack
 
 **Frontend**
