@@ -47,6 +47,7 @@ Public websites I contributed to:
 - [Dream Drive ↗](https://www.dream-drive.co.in/)
 - [Weboku ↗](https://weboku.com/)
 - [Shri Shri Basmati Rice ↗](https://shrishribasmatirice.com/)
+- [Beyond Learrning ↗](https://www.beyondlearrning.com/)
 
 ---
 
